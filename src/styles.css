@@ -48,7 +48,4 @@ li{margin:4px 0}
 .cert{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}
 .cert:last-child{border:0}
 .cert small{color:var(--muted)}
-.contact a.c{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--text)}
-.contact a.c small{display:block;color:var(--muted)}
-.contact a.c:hover{border-color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px;text-align:center}

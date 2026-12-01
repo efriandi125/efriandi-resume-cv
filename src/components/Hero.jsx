@@ -16,8 +16,6 @@ export default function Hero() {
       <p className="lead">{PROFILE.about}</p>
       <div className="btns">
         <a className="btn p" href="#projects">Lihat proyek</a>
-        <a className="btn" href={`https://wa.me/${PROFILE.wa}`}>WhatsApp</a>
-        <a className="btn" href={`mailto:${PROFILE.email}`}>Email</a>
       </div>
       <div className="stats">
         {STATS.map(([big, small]) => (

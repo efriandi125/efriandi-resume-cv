@@ -6,7 +6,6 @@ import Experience from "./components/Experience.jsx";
 import Projects from "./components/Projects.jsx";
 import Skills from "./components/Skills.jsx";
 import Education from "./components/Education.jsx";
-import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import { PROFILE } from "./data.js";
 
@@ -28,7 +27,6 @@ export default function App() {
         <Projects />
         <Skills />
         <Education />
-        <Contact />
       </main>
       <Footer />
     </>

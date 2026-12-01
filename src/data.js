@@ -1,9 +1,6 @@
 export const PROFILE = {
   name: "Efriandi",
   title: "Senior Software Engineer • Odoo & Python Developer",
-  phone: "082281149006",
-  wa: "6282281149006",
-  email: "efriandi135@gmail.com",
   about:
     "Profesional TI dengan pengalaman dalam pemrograman, pemecahan masalah (problem solving), dan deployment aplikasi ke server. Saat ini aktif mengembangkan solusi ERP Odoo dan terus meningkatkan keterampilan sejalan dengan perkembangan teknologi terbaru.",
 };
@@ -14,7 +11,6 @@ export const NAV = [
   ["projects", "Proyek"],
   ["skills", "Keahlian"],
   ["education", "Pendidikan"],
-  ["contact", "Kontak"],
 ];
 
 export const EXPERIENCE = [
