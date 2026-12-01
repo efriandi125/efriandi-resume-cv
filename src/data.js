@@ -99,7 +99,6 @@ export const SKILLS = [
   ["Frontend", ["JavaScript", "React", "HTML", "CSS", "jQuery"]],
   ["Database", ["PostgreSQL", "MySQL"]],
   ["DevOps & Tools", ["Docker", "NGINX", "Ubuntu", "Git", "GitHub Actions", "Azure DevOps", "Odoo.sh", "Grafana", "Prometheus"]],
-  ["Praktik", ["OOP", "MVC", "ERD", "Laporan PDF (ReportLab)", "Ekspor Excel"]],
 ];
 
 export const EDUCATION = { school: "Universitas Bunda Mulia", major: "Sistem Informasi", period: "2017 – 2021" };
