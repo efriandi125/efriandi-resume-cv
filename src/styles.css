@@ -39,7 +39,6 @@ h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
 .meta{color:var(--muted);font-size:14px;margin:2px 0 8px}
 ul{margin:8px 0 0;padding-left:20px}
 li{margin:4px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
 .card h3{margin:0 0 4px;font-size:18px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -49,3 +48,18 @@ li{margin:4px 0}
 .cert:last-child{border:0}
 .cert small{color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px;text-align:center}
+.car{outline:none}
+.car:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:14px}
+.car-view{overflow:hidden;border-radius:14px}
+.car-track{display:flex;transition:transform .35s ease}
+.car-slide{flex:0 0 100%;min-width:0;display:flex}
+.car-slide .card{flex:1}
+.car-ctrl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.car-btn{width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;padding:0;display:grid;place-items:center}
+.car-btn:hover{border-color:var(--accent);color:var(--accent)}
+.car-mid{display:flex;flex-direction:column;align-items:center;gap:8px}
+.car-count{color:var(--muted);font-size:14px}
+.dots{display:flex;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
+.dot.on{background:var(--accent);width:24px;border-radius:99px}
+@media (prefers-reduced-motion:reduce){.car-track{transition:none}}
