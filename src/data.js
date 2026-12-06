@@ -9,6 +9,7 @@ export const NAV = [
   ["about", "Tentang"],
   ["experience", "Pengalaman"],
   ["projects", "Proyek"],
+  ["portfolio", "Portofolio"],
   ["skills", "Keahlian"],
   ["education", "Pendidikan"],
 ];
@@ -91,6 +92,33 @@ export const PROJECTS = [
       "Modul perpajakan Gunggung: pelaporan pajak format Excel dan XML untuk Coretax.",
       "Modul sinkronisasi data TikTok Shop melalui Golang SDK API dengan framework Gin.",
     ],
+  },
+];
+
+export const PORTFOLIO = [
+  {
+    name: "Lithangs — Wedding Venue Booking & Negotiation",
+    category: "Full-Stack Web App · Arsitektur MVC",
+    desc: "Aplikasi pemesanan wedding venue dengan negosiasi harga dua arah, persetujuan harga final, dan pembayaran terintegrasi.",
+    points: [
+      "Alur booking dan negosiasi harga dua arah antara customer dan vendor hingga persetujuan (approval) harga final.",
+      "Autentikasi JWT berbasis peran (bcrypt), pengelolaan profil rekening bank vendor, serta pembuatan PDF Invoice & Kwitansi resmi dengan ReportLab.",
+      "Integrasi pembayaran otomatis ke layanan Mock Payment Gateway ketika pengajuan berstatus APPROVED.",
+    ],
+    stack: ["FastAPI (MVC)", "React", "Vite", "PostgreSQL", "SQLAlchemy", "JWT", "ReportLab"],
+    url: "https://github.com/efriandi125/simulation-wedding-negotiation",
+  },
+  {
+    name: "Mock Payment Gateway — Payment Testing Simulator",
+    category: "Full-Stack Web App · Arsitektur MVC",
+    desc: "Simulator payment gateway untuk pengujian transaksi pembayaran dan validasi rekening bank secara real-time.",
+    points: [
+      "Validasi status nomor rekening otomatis (rekening aktif, tidak ditemukan, atau nonaktif) beserta pencatatan seluruh riwayat transaksi.",
+      "REST API FastAPI berarsitektur MVC dengan PostgreSQL untuk pemrosesan pembayaran dan manajemen rekening, dilengkapi unit test pytest.",
+      "Dashboard interaktif berbasis React 19 dan Vite untuk simulasi pembayaran, pemantauan metrik, dan manajemen rekening terdaftar.",
+    ],
+    stack: ["FastAPI (MVC)", "React 19", "Vite", "PostgreSQL", "SQLAlchemy", "Pytest"],
+    url: "https://github.com/efriandi125/simulation-payment-testing",
   },
 ];
 

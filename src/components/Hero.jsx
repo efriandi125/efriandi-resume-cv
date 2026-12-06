@@ -16,6 +16,7 @@ export default function Hero() {
       <p className="lead">{PROFILE.about}</p>
       <div className="btns">
         <a className="btn p" href="#projects">Lihat proyek</a>
+        <a className="btn" href="#portfolio">Lihat portofolio</a>
       </div>
       <div className="stats">
         {STATS.map(([big, small]) => (

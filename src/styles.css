@@ -16,7 +16,7 @@ nav a.l{color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:8
 nav a.l:hover{background:var(--soft);color:var(--text)}
 .ib{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer;font:inherit}
 .burger{display:none}
-@media (max-width:760px){.burger{display:inline-block}nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:10px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+@media (max-width:840px){.burger{display:inline-block}nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:10px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
 .hero{padding:72px 20px 48px}
 .tag{display:inline-block;background:var(--soft);color:var(--accent);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
 h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:16px 0 8px;letter-spacing:-.02em}
@@ -62,4 +62,12 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 .dots{display:flex;gap:8px}
 .dot{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
 .dot.on{background:var(--accent);width:24px;border-radius:99px}
-@media (prefers-reduced-motion:reduce){.car-track{transition:none}}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.pf-card{display:flex;flex-direction:column;transition:border-color .2s ease}
+.pf-card:hover{border-color:var(--accent)}
+.pf-desc{color:var(--muted);margin:6px 0 4px;font-size:15px}
+.pf-chips{margin-top:14px}
+.pf-foot{margin-top:auto;padding-top:16px}
+.pf-link{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;border:1px solid var(--accent);font-weight:600;font-size:14px;text-decoration:none;color:var(--accent);transition:background .2s ease,color .2s ease}
+.pf-link:hover{background:var(--accent);color:var(--on)}
+@media (prefers-reduced-motion:reduce){.car-track,.pf-card,.pf-link{transition:none}}
