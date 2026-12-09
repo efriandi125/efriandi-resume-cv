@@ -133,7 +133,6 @@ export const EDUCATION = {
   school: "Universitas Bunda Mulia",
   major: "Sistem Informasi",
   period: "2017 – 2021",
-  url: "https://pddikti.kemdiktisaintek.go.id/detail-mahasiswa/tkcVTm9zm7yRlqyPo4wk6hXiS8UYb8TGOvIlVRwPXZRI02P39t6ucIUTh2AJxwp2sZh9ZQ==",
 };
 
 export const CERTS = [

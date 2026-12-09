@@ -9,11 +9,6 @@ export default function Education() {
           <h3>{EDUCATION.school}</h3>
           <div className="meta" style={{ margin: 0 }}>{EDUCATION.major} · {EDUCATION.period}</div>
         </div>
-        {EDUCATION.url && (
-          <a href={EDUCATION.url} target="_blank" rel="noopener noreferrer">
-            Verifikasi di PDDikti
-          </a>
-        )}
       </div>
       <div className="card">
         {CERTS.map((c) => (
