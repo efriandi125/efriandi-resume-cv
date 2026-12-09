@@ -50,7 +50,7 @@ li{margin:4px 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--text);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}.chip-logo{width:15px;height:15px;display:block;flex-shrink:0}.chip-logo-go{width:20px;height:15px}.chip-logo-docker{width:18px;height:15px}
 .skillgrp h3{font-size:15px;color:var(--muted);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.06em}
-.cert{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}
+.edu{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.cert{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}
 .cert:last-child{border:0}
 .cert small{color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px;text-align:center}
