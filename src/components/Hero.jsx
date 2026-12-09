@@ -1,13 +1,26 @@
 import { useEffect, useRef, useState } from "react";
 import { PROFILE } from "../data.js";
-import { OdooLogo, PythonLogo, GolangLogo } from "./TechLogos.jsx";
+import {
+  OdooLogo,
+  OwlLogo,
+  PythonLogo,
+  GolangLogo,
+  DockerLogo,
+  CiLogo,
+  CdLogo,
+} from "./TechLogos.jsx";
 
 const STATS = [
   { big: "4+ tahun", small: "pengalaman profesional" },
   {
     big: "Odoo",
     small: "ERP, OWL 2.0, Odoo.sh",
-    logos: <OdooLogo className="stat-logo" />,
+    logos: (
+      <>
+        <OdooLogo className="stat-logo" />
+        <OwlLogo className="stat-logo" />
+      </>
+    ),
   },
   {
     big: "Python · Go",
@@ -19,7 +32,17 @@ const STATS = [
       </>
     ),
   },
-  { big: "Docker · CI", small: "deployment dan otomasi" },
+  {
+    big: "Docker · CI/CD",
+    small: "deployment dan otomasi",
+    logos: (
+      <>
+        <DockerLogo className="stat-logo stat-logo-docker" />
+        <CiLogo className="stat-logo" />
+        <CdLogo className="stat-logo" />
+      </>
+    ),
+  },
 ];
 
 const ACTIONS = [
@@ -100,7 +123,7 @@ export default function Hero() {
         {STATS.map(({ big, small, logos }) => (
           <div className="stat" key={big}>
             <div className="stat-head">
-              {logos && <span className="stat-logos">{logos}</span>}
+              <span className="stat-logos">{logos}</span>
               <b>{big}</b>
             </div>
             <span>{small}</span>

@@ -126,7 +126,7 @@ export const SKILLS = [
   ["ERP & Backend", ["Odoo", "OWL 2.0", "Python", "Django", "FastAPI", "Golang (Gin)", "PHP", "REST API"]],
   ["Frontend", ["JavaScript", "React", "HTML", "CSS", "jQuery"]],
   ["Database", ["PostgreSQL", "MySQL"]],
-  ["DevOps & Tools", ["Docker", "NGINX", "Ubuntu", "Git", "GitHub Actions", "Azure DevOps", "Odoo.sh", "Grafana", "Prometheus"]],
+  ["DevOps & Tools", ["Docker", "NGINX", "Ubuntu", "Git", "GitHub Actions", "CI", "CD", "Azure DevOps", "Odoo.sh", "Grafana", "Prometheus"]],
 ];
 
 export const EDUCATION = { school: "Universitas Bunda Mulia", major: "Sistem Informasi", period: "2017 – 2021" };

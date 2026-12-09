@@ -1,11 +1,23 @@
 import Section from "./Section.jsx";
 import { SKILLS } from "../data.js";
-import { OdooLogo, PythonLogo, GolangLogo } from "./TechLogos.jsx";
+import {
+  OdooLogo,
+  OwlLogo,
+  PythonLogo,
+  GolangLogo,
+  DockerLogo,
+  CiLogo,
+  CdLogo,
+} from "./TechLogos.jsx";
 
 const SKILL_ICONS = {
   Odoo: <OdooLogo className="chip-logo" />,
+  "OWL 2.0": <OwlLogo className="chip-logo" />,
   Python: <PythonLogo className="chip-logo" />,
   "Golang (Gin)": <GolangLogo className="chip-logo chip-logo-go" />,
+  Docker: <DockerLogo className="chip-logo chip-logo-docker" />,
+  CI: <CiLogo className="chip-logo" />,
+  CD: <CdLogo className="chip-logo" />,
 };
 
 export default function Skills() {
