@@ -9,6 +9,7 @@ import {
   CiLogo,
   CdLogo,
 } from "./TechLogos.jsx";
+import { BrandLogo, RestLogo, hasBrand } from "./BrandIcons.jsx";
 
 const SKILL_ICONS = {
   Odoo: <OdooLogo className="chip-logo" />,
@@ -18,7 +19,12 @@ const SKILL_ICONS = {
   Docker: <DockerLogo className="chip-logo chip-logo-docker" />,
   CI: <CiLogo className="chip-logo" />,
   CD: <CdLogo className="chip-logo" />,
+  "REST API": <RestLogo className="chip-logo" />,
+  "Odoo.sh": <OdooLogo className="chip-logo" />,
 };
+
+const iconFor = (s) =>
+  SKILL_ICONS[s] ?? (hasBrand(s) ? <BrandLogo name={s} className="chip-logo" /> : null);
 
 export default function Skills() {
   return (
@@ -29,7 +35,7 @@ export default function Skills() {
           <div className="chips">
             {list.map((s) => (
               <span className="chip" key={s}>
-                {SKILL_ICONS[s]}
+                {iconFor(s)}
                 {s}
               </span>
             ))}
