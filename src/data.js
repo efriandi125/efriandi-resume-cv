@@ -120,6 +120,18 @@ export const PORTFOLIO = [
     stack: ["FastAPI (MVC)", "React 19", "Vite", "PostgreSQL", "SQLAlchemy", "Pytest"],
     url: "https://github.com/efriandi125/simulation-payment-testing",
   },
+  {
+    name: "kitaManggung — Booking Jasa MC Wedding & Ulang Tahun",
+    category: "Full-Stack Web App · REST API",
+    desc: "Aplikasi pemesanan MC untuk wedding dan ulang tahun dengan filter lokasi, kalender booking, dan pembayaran bertahap.",
+    points: [
+      "Pencarian MC berdasarkan kota dan jenis acara, dengan date picker yang mengunci tanggal yang sudah dibooking.",
+      "Pembayaran DP 30% dan pelunasan lewat Mock Payment Gateway, termasuk biaya maintenance dan riwayat transaksi.",
+      "Pembatalan dengan refund 100% atau 70% ke wallet, serta penarikan saldo ke rekening tujuan.",
+    ],
+    stack: ["Express.js", "React", "Vite", "PostgreSQL", "JWT", "bcrypt"],
+    url: "https://github.com/efriandi125/simulation-websitemc",
+  },
 ];
 
 export const SKILLS = [

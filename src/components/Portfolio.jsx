@@ -1,16 +1,67 @@
+import { useEffect, useRef, useState } from "react";
 import Section from "./Section.jsx";
 import { PORTFOLIO } from "../data.js";
 
+// Harus sama dengan breakpoint .pf-card di styles.css
+const NARROW = "(max-width: 720px)";
+
 export default function Portfolio() {
+  const [narrow, setNarrow] = useState(() => window.matchMedia(NARROW).matches);
+  const [position, setPosition] = useState(0);
+  const touchStartX = useRef(null);
+  const total = PORTFOLIO.length;
+  const perView = narrow ? 1 : 2;
+  const pages = Math.max(total - perView + 1, 1);
+  const index = Math.min(position, pages - 1);
+
+  useEffect(() => {
+    const query = window.matchMedia(NARROW);
+    const update = () => setNarrow(query.matches);
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
+  }, []);
+
+  const go = (i) => setPosition((i + pages) % pages);
+
+  const onKeyDown = (e) => {
+    if (e.key === "ArrowLeft") go(index - 1);
+    if (e.key === "ArrowRight") go(index + 1);
+  };
+  const onTouchStart = (e) => { touchStartX.current = e.touches[0].clientX; };
+  const onTouchEnd = (e) => {
+    if (touchStartX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    touchStartX.current = null;
+    if (Math.abs(dx) > 50) go(dx < 0 ? index + 1 : index - 1);
+  };
+
   return (
     <Section
       id="portfolio"
       title="Portofolio"
       sub="Aplikasi full-stack dan repositori open-source yang dapat diakses publik di GitHub."
     >
-      <div className="pf-grid">
-        {PORTFOLIO.map((item) => (
-          <article className="card pf-card" key={item.url}>
+      <div
+        className="car"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label="Portofolio"
+        tabIndex={0}
+        onKeyDown={onKeyDown}
+      >
+        <div className="car-view" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
+          <div
+            className="car-track pf-track"
+            style={{ transform: `translateX(calc(${-index} * (100% + 18px) / ${perView}))` }}
+          >
+            {PORTFOLIO.map((item, i) => (
+              <article
+                className="card pf-card"
+                key={item.url}
+                aria-label={`${i + 1} dari ${total}`}
+                aria-roledescription="slide"
+                inert={i < index || i >= index + perView}
+              >
             <h3>{item.name}</h3>
             <div className="meta">{item.category}</div>
             <p className="pf-desc">{item.desc}</p>
@@ -32,8 +83,31 @@ export default function Portfolio() {
                 Lihat di GitHub ↗
               </a>
             </div>
-          </article>
-        ))}
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {pages > 1 && (
+          <div className="car-ctrl">
+            <button className="ib car-btn" onClick={() => go(index - 1)} aria-label="Portofolio sebelumnya">‹</button>
+            <div className="car-mid">
+              <span className="car-count" aria-live="polite">{index + 1} / {pages}</span>
+              <div className="dots">
+                {Array.from({ length: pages }, (_, i) => (
+                  <button
+                    key={i}
+                    className={`dot${i === index ? " on" : ""}`}
+                    onClick={() => go(i)}
+                    aria-label={`Lihat posisi ${i + 1}`}
+                    aria-current={i === index}
+                  />
+                ))}
+              </div>
+            </div>
+            <button className="ib car-btn" onClick={() => go(index + 1)} aria-label="Portofolio berikutnya">›</button>
+          </div>
+        )}
       </div>
     </Section>
   );

@@ -68,7 +68,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 .dots{display:flex;gap:8px}
 .dot{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
 .dot.on{background:var(--accent);width:24px;border-radius:99px}
-.pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.pf-track{gap:18px}
+.pf-track .pf-card{flex:0 0 calc((100% - 18px) / 2);min-width:0}
+@media (max-width:720px){.pf-track .pf-card{flex-basis:100%}}
 .pf-card{display:flex;flex-direction:column;transition:border-color .2s ease}
 .pf-card:hover{border-color:var(--accent)}
 .pf-desc{color:var(--muted);margin:6px 0 4px;font-size:15px}
