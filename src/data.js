@@ -135,7 +135,7 @@ export const PORTFOLIO = [
 ];
 
 export const SKILLS = [
-  ["ERP & Backend", ["Odoo", "OWL 2.0", "Python", "Django", "FastAPI", "Golang (Gin)", "PHP", "REST API"]],
+  ["ERP & Backend", ["Odoo", "OWL 2.0", "Python", "Django", "FastAPI", "Express.js", "Golang (Gin)", "PHP", "REST API"]],
   ["Frontend", ["JavaScript", "React", "HTML", "CSS", "jQuery"]],
   ["Database", ["PostgreSQL", "MySQL"]],
   ["DevOps & Tools", ["Docker", "NGINX", "Ubuntu", "Git", "GitHub Actions", "CI", "CD", "Azure DevOps", "Odoo.sh", "Grafana", "Prometheus"]],
